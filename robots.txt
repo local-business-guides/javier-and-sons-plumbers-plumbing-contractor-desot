@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://local-business-guides.github.io/javier-and-sons-plumbers-plumbing-contractor-desot/sitemap.xml
